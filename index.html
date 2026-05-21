@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Praneeth Kakarla.PORTFOLIO — Mission Journey</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+<!-- ✅ LINKED STYLESHEET -->
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- SCROLL BAR -->
+<div id="scroll-progress"></div>
+
+<!-- HUD -->
+<div id="hud">
+  <div class="hud-logo"><em>&lt;</em>PRANEETH PORTFOLIO<em>/&gt;</em></div>
+  <ul class="hud-nav">
+    <li><a href="#hero">./Home</a></li>
+    <li><a href="#about">./About</a></li>
+    <li><a href="#skills">./Skills</a></li>
+    <li><a href="#projects">./Projects</a></li>
+    <li><a href="#certs">./Certs</a></li>
+    <li><a href="#contact">./Contact</a></li>
+  </ul>
+  <div class="hud-game">
+    <div class="hud-xp-wrap">
+      XP&nbsp;
+      <div class="hud-xp-bar"><div class="hud-xp-fill" id="xp-fill"></div></div>
+      &nbsp;<span id="xp-num">0</span>
+    </div>
+    <div class="hud-items">
+      <div class="hud-item" id="itm-key" title="Secret Key">🗝</div>
+      <div class="hud-item" id="itm-map" title="Tactical Map">🗺</div>
+      <div class="hud-item" id="itm-chip" title="Code Chip">💾</div>
+      <div class="hud-item" id="itm-badge" title="Elite Badge">🏅</div>
+    </div>
+    <div class="hud-lives" id="hud-lives">❤❤❤</div>
+  </div>
+</div>
+
+<!-- NOTIFICATIONS -->
+<div id="game-notif"></div>
+
+<!-- ══ MISSION INTRO SCREEN ══ -->
+<div id="mission-intro">
+  <p class="mi-eyebrow"> Classified briefing — eyes only</p>
+  <h1 class="mi-title">MISSION<br/><b>JOURNEY</b></h1>
+  <p class="mi-sub">A Portfolio Adventure · 6 Zones · 1 Final Boss</p>
+  <div class="mi-rules">
+    <ul>
+      <li><b>SCROLL</b> through the portfolio to explore all 6 zones</li>
+      <li><b>COLLECT</b> hidden items scattered across sections</li>
+      <li><b>SOLVE</b> puzzles to crack vaults &amp; earn XP</li>
+      <li><b>DEFEAT</b> the final boss to complete your mission</li>
+    </ul>
+  </div>
+  <button class="mi-btn" id="start-btn">⚡ &nbsp;START MISSION</button>
+</div>
+
+<!-- ══════════════ ZONE 1 — HERO ══════════════ -->
+<section id="hero">
+  <div class="hero-content">
+    <p class="hero-pre">Mission active — zone 1 of 6 &nbsp;<span>_</span></p>
+    <h1 class="hero-name"><b>PRANEETH_</b>KAKARLA</h1>
+    <p class="hero-role">SWE, Frontend &amp; Web Developer, AI Engineer and Marketing agency founder</p>
+    <p class="hero-tag">
+      I build <b>fast</b>, <b>accessible</b>, and <b>visually sharp</b> web experiences.<br/>
+      Clean code. Zero compromise.
+    </p>
+    <div class="zone-banner">
+      <span class="zb-icon">🗝</span>
+      <div>
+        <div class="zb-label">Zone 01 — The Entrance</div>
+        Welcome, agent. A secret key has been hidden on this page. Find it to unlock Zone 2.
+      </div>
+    </div>
+    <div class="clue" id="cl-key" onclick="collect('key','itm-key','🗝','Secret Key','Access to Zone 2 unlocked! Proceed to the identity scan.',30)">
+      <span class="clue-ico">🗝</span>
+      <span>[ ANOMALY DETECTED — click to investigate ]</span>
+    </div>
+    <div class="hero-btns">
+      <a href="#about" class="btn btn-p">Proceed to Zone 2 →</a>
+      <a href="#contact" class="btn btn-o">Skip to Contact</a>
+    </div>
+  </div>
+  <div class="hero-status">
+    <div><span class="sdot"></span>MISSION ACTIVE</div>
+    <div style="margin-top:4px">ZONE 1 / 6</div>
+  </div>
+</section>
+
+<!-- ══════════════ ZONE 2 — ABOUT ══════════════ -->
+<section id="about">
+  <p class="slabel">zone 02 - Introduction</p>
+  <h2 class="stitle">ABOUT <b>ME</b></h2>
+  <div class="zone-banner">
+    <span class="zb-icon">⚠️</span>
+    <div>
+      <div class="zb-label">Obstacle Detected — Wrong Path = -1 Life</div>
+      The system is running an identity check. Answer correctly to pass.
+    </div>
+  </div>
+  <div class="obs-box" id="obs1">
+    <div class="obs-hdr">🚧 Obstacle — Which of the following is not a programming language?</div>
+    <div class="obs-opts">
+      <button class="obs-btn" onclick="obstacle(this,'obs1',false)">Python</button>
+      <button class="obs-btn" onclick="obstacle(this,'obs1',true)">HTML</button>
+      <button class="obs-btn" onclick="obstacle(this,'obs1',false)">java</button>
+      <button class="obs-btn" onclick="obstacle(this,'obs1',false)">C++</button>
+    </div>
+    <p class="obs-hint">Choose carefully — wrong paths drain your lives.</p>
+  </div>
+  <div class="about-grid">
+    <div class="term">
+      <div class="term-bar">
+        <div class="td tr"></div><div class="td ty"></div><div class="td tg"></div>
+        <span class="term-ttl">bash — identity_scan.sh</span>
+      </div>
+      <div class="term-body">
+        <div><span class="tp">$ </span><span class="tc">Who am i?</span></div>
+        <div class="to"><span class="th">Kakarla Laxmi Praneeth Kumar</span></div>
+        <br/>
+        <div><span class="tp">$ </span><span class="tc">cat role.txt</span></div>
+        <div class="to">SWE, Frontend &amp; Web Developer, AI Engineer !!</div>
+        <br/>
+        <div><span class="tp">$ </span><span class="tc">cat stack.txt</span></div>
+        <div class="to">Java · SQL  · Basic Python · Frontend development </div>
+        <br/>
+        <div><span class="tp">$ </span><span class="tc">cat status.txt</span></div>
+        <div class="to"><span class="ta">open_to_work: true</span></div>
+        <br/>
+        <div><span class="tp">$ <span class="tc">_</span></span></div>
+      </div>
+    </div>
+    <div class="about-text">
+      <p>Hey! I'm <b>Praneeth</b> — a Frontend Developer and AI EEngineer passionate about turning complex problems into clean, user-friendly interfaces. I obsess over performance, accessibility, and the tiny micro-interactions that make a product feel <b>alive</b>.</p>
+      <p>As the founder of an AI automation & marketing agency, I help businesses streamline operations using <b>AI automations and intelligent AI agents</b>. Through strong networking and real-world client work, I’ve delivered solutions that improve productivity, customer engagement, and business growth.</p> <p>I love the intersection of <b>business, design, and engineering</b> — where creativity meets smart automation.</p> <div class="ainfo">
+      <div class="ainfo">
+        <div class="ai"><div class="ai-l">Experience</div><div class="ai-v">6+ months</div></div>
+        <div class="ai"><div class="ai-l">Projects Done</div><div class="ai-v">5+</div></div>
+        <div class="ai"><div class="ai-l">Degree</div><div class="ai-v">B-TECH Computer science</div></div>
+        <div class="ai"><div class="ai-l">Status</div><div class="ai-v">Open to Work</div></div>
+      </div>
+      <div class="clue" id="cl-map" onclick="collect('map','itm-map','🗺','Tactical Map','Zone 3 map acquired! The skills database is now accessible.',25)" style="margin-top:1.5rem">
+        <span class="clue-ico">🗺</span>
+        <span>[ ENCRYPTED FILE DETECTED — click to decrypt ]</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ ZONE 3 — SKILLS ══════════════ -->
+<section id="skills">
+  <p class="slabel"> zone 03 — skills </p>
+  <h2 class="stitle">TECH <b>SKILLS</b></h2>
+  <div class="zone-banner">
+    <span class="zb-icon">🧩</span>
+    <div>
+      <div class="zb-label">Puzzle Zone — Crack it</div>
+      A puzzle is blocking the skills database. Solve it to earn XP and proceed.
+    </div>
+  </div>
+  <div class="puz-box" id="puz1">
+    <div class="puz-hdr">🧩 Puzzle </div>
+    <p class="puz-q">What’s the first thing programmers do after an error?</p>
+    <div class="puz-opts">
+      <button class="puz-opt" onclick="puzzle('puz1',this,false)">Panic</button>
+      <button class="puz-opt" onclick="puzzle('puz1',this,false)">Blame the interface</button>
+      <button class="puz-opt" onclick="puzzle('puz1',this,false)">claude it</button>
+      <button class="puz-opt" onclick="puzzle('puz1',this,true)">All of the above</button>
+    </div>
+    <p class="puz-win">✓ VAULT CRACKED — Skills database unlocked! +40 XP</p>
+  </div>
+    <div class="sk-grid">
+      <div class="sk-card">
+        <div class="sk-card-hdr"><span class="sk-cat">Skills</span><span class="sk-cnt">08 tools</span></div>
+        <div class="sk-tags"><span class="sk-tag">Java</span><span class="sk-tag">SQL</span><span class="sk-tag">Baic Python</span><span class="sk-tag">Frontend development</span><span class="sk-tag">JavaScript</span><span class="sk-tag">AI Automation</span><span class="sk-tag">AI agents</span></div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-card-hdr"><span class="sk-cat">Tools &amp; Workflow</span><span class="sk-cnt">07 tools</span></div>
+        <div class="sk-tags"><span class="sk-tag">Git</span><span class="sk-tag">GitHub</span><span class="sk-tag">Figma</span><span class="sk-tag">VS Code</span><span class="sk-tag">Google colab</span><span class="sk-tag">AWS</span></div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-card-hdr"><span class="sk-cat">Core Competencies</span><span class="sk-cnt">05 tools</span></div>
+        <div class="sk-tags"><span class="sk-tag">Problem solving</span><span class="sk-tag">Analytical Thinking</span><span class="sk-tag">Communication</span><span class="sk-tag">Adaptability</span><span class="sk-tag">Firebase</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="clue" id="cl-chip" onclick="collect('chip','itm-chip','💾','Code Chip','Rare code chip extracted! Projects archive is now accessible.',35)">
+    <span class="clue-ico">💾</span>
+    <span>[ ENCRYPTED CODE CHIP — click to extract ]</span>
+  </div>
+</section>
+
+<!-- ══════════════ ZONE 4 — PROJECTS ══════════════ -->
+<section id="projects">
+  <p class="slabel"> zone 04 — projects</p>
+  <h2 class="stitle">FEATURED <b>PROJECTS</b></h2>
+  <div class="zone-banner">
+    <span class="zb-icon">⚠️</span>
+    <div>
+      <div class="zb-label">Obstacle — Framework Gauntlet</div>
+      Answer the following question to enter the project archive.
+    </div>
+  </div>
+  <div class="obs-box" id="obs2">
+    <div class="obs-hdr">🚧 Obstacle — What does a developer do after fixing one bug?</div>
+    <div class="obs-opts">
+      <button class="obs-btn" onclick="obstacle(this,'obs2',false)">Celebrate peacefully</button>
+      <button class="obs-btn" onclick="obstacle(this,'obs2',false)">Sleep early</button>
+      <button class="obs-btn" onclick="obstacle(this,'obs2',true)">Create 10 new bugs accidentally</button>
+      <button class="obs-btn" onclick="obstacle(this,'obs2',false)">Can spend some tim with friends</button>
+    </div>
+    <p class="obs-hint">Only one path leads to the archive — choose wisely.</p>
+  </div>
+  <div class="prj-grid">
+    <div class="prj-card"><div class="prj-top"></div><div class="prj-body"><p class="prj-num">PROJECT_01</p><h3 class="prj-ttl">Load forcasting using LSTM</h3><p class="prj-desc">– Developed an LSTM-based model to forecast short-term energy demand using historical data,
+achieving a 15% improvement in prediction accuracy and supporting improved resource planning.</p><div class="prj-stack"><span class="prj-tag">Python</span><span class="prj-tag">LSTM</span><span class="prj-tag">Time series data</span><a href="#" class="prj-link">Source code</a></div></div></div>
+    <div class="prj-card"><div class="prj-top"></div><div class="prj-body"><p class="prj-num">PROJECT_02</p><h3 class="prj-ttl">biometric attendence system</h3><p class="prj-desc">– Designed a facial recognition-based attendance tracker with location validation. Reduced manual
+errors by 90% and enabled automated daily reports.</p><div class="prj-stack"><span class="prj-tag">Pyhton</span><span class="prj-tag">Open cv</span><span class="prj-tag">MongoDB</span><span class="prj-tag">HTML and CSS</span></div><div class="prj-links"><a href="#" class="prj-link">Source code</a></div></div></div>
+    <div class="prj-card"><div class="prj-top"></div><div class="prj-body"><p class="prj-num">PROJECT_03</p><h3 class="prj-ttl">E commerce website</h3><p class="prj-desc">– Collaborated with a group to design and develop a small-scale e-commerce website featuring product
+listings, shopping cart functionality, and order management, with a focus on clean UI and smooth user experience.</p><div class="prj-stack"><span class="prj-tag">JavaScript</span><span class="prj-tag">PHP</span><span class="prj-tag">HTML and CSS </span><span class="prj-tag">SQL</span></div><div class="prj-links"><a href="#" class="prj-link">Source code</a></div></div></div>
+    <div class="prj-card"><div class="prj-top"></div><div class="prj-body"><p class="prj-num">PROJECT_04</p><h3 class="prj-ttl">Clubout a social media platform for events</h3><p class="prj-desc">Unifying fragmented hobby communities through AI-powered interest matching, geolocation discovery, and QR-verified attendance. Bridging digital networking and real-world engagement to fight urban isolation and build authentic, like-minded communities.</p><div class="prj-stack"><span class="prj-tag">Flutter for frontend</span><span class="prj-tag">REST API</span><span class="prj-tag">Spring boot for Backend</span><span class="prj-tag">AWS for deployment</span><span class="prj-tag">GIT</span></div><div class="prj-links"><a href="#" class="prj-link">Source Code</a></div></div></div>
+  </div>
+</section>
+
+<!-- ══════════════ ZONE 5 — CERTIFICATES ══════════════ -->
+<section id="certs">
+  <p class="slabel"> zone 05 </p>
+  <h2 class="stitle">CERTIFICATES &amp; <b>BADGES</b></h2>
+  <div class="zone-banner">
+    <span class="zb-icon">🧩</span>
+    <div>
+      <div class="zb-label">Puzzle Zone — Final Vault</div>
+      One last puzzle locks the credentials vault. Crack it to collect the elite badge.
+    </div>
+  </div>
+  <div class="puz-box" id="puz2">
+    <div class="puz-hdr">🧩 Puzzle — JavaScript Vault Lock</div>
+    <p class="puz-q">What is a developer’s biggest enemy?</p>
+    <div class="puz-opts">
+      <button class="puz-opt" onclick="puzzle('puz2',this,false)">More lines of code</button>
+      <button class="puz-opt" onclick="puzzle('puz2',this,false)">Device</button>
+      <button class="puz-opt" onclick="puzzle('puz2',this,true)">Missing semicoln</button>
+      <button class="puz-opt" onclick="puzzle('puz2',this,false)">internet</button>
+    </div>
+    <p class="puz-win">✓ VAULT CRACKED — Credentials unlocked! +50 XP</p>
+  </div>
+  <div class="cert-grid">
+  <div class="cert"><div class="cert-ico">🏅</div><div><p class="cert-iss">AWS</p><p class="cert-nm">Cloud practitioner</p><p class="cert-dt">Issued: Aug-2024
+  </p></div></div>
+  </div>
+  <div class="clue" id="cl-badge" onclick="collect('badge','itm-badge','🏅','Elite Badge','Elite badge claimed! You are ready to face the Final Boss.',40)" style="margin-top:2rem">
+    <span class="clue-ico">🏅</span>
+    <span>[ HIDDEN BADGE DETECTED — click to claim ]</span>
+  </div>
+</section>
+
+<!-- ══════════════ ZONE 6 — CONTACT ══════════════ -->
+<section id="contact">
+  <p class="slabel"> zone 06 </p>
+  <h2 class="stitle">GET IN <b>TOUCH</b></h2>
+  <div class="cin">
+    <p>I'm currently <b>open to new opportunities</b> — freelance, contract, or full-time. Whether you have a project idea, a job opening, or just want to say hi, my inbox is always open.</p>
+<div class="ctc-links">
+<a href="https://mail.google.com/mail/?view=cm&to=praneeth.kakarla20@gmail.com&su=Hello%20Praneeth" class="ctc-link" target="_blank">
+  <span class="ctc-ico">✉</span> Email Me
+</a>
+  <a href="https://github.com/Praneeth-Kakarla" class="ctc-link" target="_blank"><span class="ctc-ico">⌥</span> GitHub</a>
+  <a href="https://www.linkedin.com/in/praneeth-kumar20/" class="ctc-link" target="_blank"><span class="ctc-ico">◈</span> LinkedIn</a>
+  <a href="https://drive.google.com/file/d/1F5eSsWhOIRnMnAh1Bz7-1RSVhckfxyE2/view?usp=sharing" class="ctc-link" target="_blank"><span class="ctc-ico">↓</span> Resume</a>
+</div>
+  </div>
+</section>
+
+<!-- ══════════════ FINAL BOSS ══════════════ -->
+<div id="boss">
+  <p class="boss-pre">⚡ &nbsp;final boss — zone 7 &nbsp;⚡</p>
+  <h2 class="boss-ttl">THE LAST <b>CHALLENGE</b></h2>
+  <p class="boss-sub">One answer stands between you and victory</p>
+  <div class="boss-card">
+    <p class="boss-q">
+      You have scrolled through every zone, collected items, solved puzzles, and survived obstacles.<br/><br/>
+      Now face the final challenge:<br/><br/>
+      <strong>What are we all chasing?</strong><br/>
+      <em style="font-size:.72rem;color:var(--text-dim)">(There is no wrong answer — speak your truth)</em>
+    </p>
+    <div class="boss-row">
+      <input type="text" id="boss-ans" placeholder="Type your answer…" autocomplete="off"/>
+      <button id="boss-sub" onclick="checkBoss()">Submit →</button>
+    </div>
+    <p id="boss-fb"></p>
+  </div>
+  <p class="boss-hint">Hint: Whatever you type… is correct. 🌌</p>
+</div>
+
+<!-- ══════════════ VICTORY ══════════════ -->
+<div id="victory">
+  <p class="vic-eyebrow">// mission complete — agent</p>
+  <h2 class="vic-ttl">🏆 MISSION <b>ACCOMPLISHED</b></h2>
+  <p class="vic-score" id="vic-score">Final Score: 0 XP</p>
+  <div class="vic-badges" id="vic-badges"></div>
+  <p class="vic-msg">You've explored the entire portfolio — from the code to the certificates.<br/>Now let's <b>build something great together</b>.</p>
+<div class="vic-btns">
+  <a href="https://mail.google.com/mail/?view=cm&to=praneeth.kakarla20@gmail.com&su=Hiring%20Inquiry" class="btn btn-p" target="_blank">✉&nbsp; Hire Me</a>
+  <button class="btn btn-o" onclick="location.reload()">↺&nbsp; Play Again</button>
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div>© 2025 <b>Praneeth Kakarla</b> — All rights reserved</div>
+  <div>Mission Journey Portfolio · Built by <b>Praneeth</b></div>
+</footer>
+
+<!-- ✅ LINKED JAVASCRIPT -->
+<script src="js/game.js"></script>
+
+</body>
+</html>
